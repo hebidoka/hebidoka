@@ -1,16 +1,33 @@
-## Hi there 👋
-
-<!--
-**hebidoka/hebidoka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- HEY! THIS IS MY THIRD CODE! THIS CODE IS PRETTY SIMPLE AND WAS MADE FOR MY FRIENDS AS A CHRISTMAS PRESENT, BUT AS A GIFT TO YOU ALL I'M RELEASING IT TO THE PUBLIC TOO! PLEASE DO NOT REDISTRIBUTE, BUT GO AHEAD AND FRANKENSTEIN WHATEVER YOU WANT FROM IT! DO NOT REMOVE THE CREDIT PLZ!
+        find (ctrl + f) IMG for images and URL for links! Remember to credit your stamps!
+ 
+	Please note that the positioning of some elements such as the music player are reliant on the stamps being positioned correctly! You should be able to use pretty much any stamps as long as the creators used the correct image ratio. The pagedoll will most likely need to be resized and shifted up/down or left/right depending on the image.
+ 
+        All the text and colors are hex-based, not bootstrap, so remember if you leave the song info as black or white it won't show up well on some themes!
+--><!-- WHOLE CODE START --><div class="container p-0 my-4" style="width: 370px; height:210px;"><!-- CARD --><div style="
+        background: url(IMG) center;
+        background-size: cover;
+        border: 4px #A17262 dashed;
+        border-radius: 15px;
+        transform: rotate(3deg);
+        width: 300px; height:210px;
+        margin-left:33px; margin-top:50px;"><div class="row no-gutters m-1"><div class="col-lg-12"><div class="row no-gutters m-1"><!-- NAME --><div style="border: 4px #A17262 dashed; border-radius: 15px; background-color:#C5AE9E;"><p class="text-center font-weight-bold" style="
+                            color: #F8F8F0;
+                            font-size: 1.2rem;
+                            margin-left:5px; margin-right:5px;">SOCK!!!!!!!!</p></div></div><!-- DETAILS --><div class="d-flex justify-content-between px-2" style="background-color:#A17262; border-radius: 7px; margin:3px;"><p class="font-weight-bold my-auto" style="color: #F8F8F0; font-size: 0.7rem;">NAME: sock</p></div><div class="d-flex justify-content-between px-2" style="background-color:#C5AE9E; border-radius: 7px; margin:3px;"><p class="font-weight-bold my-auto" style="color: #7E2E37; font-size: 0.7rem;">PRONOUNS: she/her</p></div><div class="d-flex justify-content-between px-2" style="background-color:#A17262; border-radius: 7px; margin:3px;"><p class="font-weight-bold my-auto" style="color: #F8F8F0; font-size: 0.7rem;">SPECIES: sock monkey</p></div><div class="d-flex justify-content-between px-2" style="background-color:#C5AE9E; border-radius: 7px; margin:3px;"><p class="font-weight-bold my-auto" style="color: #7E2E37; font-size: 0.7rem;">GENDER: cisfem</p></div><div class="d-flex justify-content-between px-2" style="background-color:#A17262; border-radius: 7px; margin:3px;"><p class="font-weight-bold my-auto" style="color: #F8F8F0; font-size: 0.7rem;">ORIENTATION: idk</p></div><!-- DETAILS END --></div><!-- STAMP 1 --><div style="width:90px; margin:1px; margin-left:5px;"><a href="https://64.media.tumblr.com/1dd23c96d5605af269ea819481d28e42/0a314c1722fc4072-d6/s100x200/1d0c5176c60e085c3a02e3d85b9ab25cf485a9c0.pnj"><img src="https://64.media.tumblr.com/1dd23c96d5605af269ea819481d28e42/0a314c1722fc4072-d6/s100x200/1d0c5176c60e085c3a02e3d85b9ab25cf485a9c0.pnj" class="fr-fic fr-dii" width="80" height="44.4375"></a></div><!-- STAMP 2 --><div style="width:90px; margin:1px;"><a href="https://64.media.tumblr.com/63924688b76eb453b38147d2039e91b0/0a314c1722fc4072-9b/s100x200/51f579595070075cbaa1b05a4c65fb39e58162e2.gifv"><img src="https://64.media.tumblr.com/63924688b76eb453b38147d2039e91b0/0a314c1722fc4072-9b/s100x200/51f579595070075cbaa1b05a4c65fb39e58162e2.gifv" class="fr-fic fr-dii" width="80" height="45.25"></a></div><!-- STAMP 3 --><div style="width:90px; margin:1px;"><a href="https://64.media.tumblr.com/8fd75d64d0e7c20279f1a1a39291aa80/6eac0cbc1027da31-3a/s100x200/05d47a200e3b7725225ba3780a47db913434afdf.gifv"><img src="https://64.media.tumblr.com/8fd75d64d0e7c20279f1a1a39291aa80/6eac0cbc1027da31-3a/s100x200/05d47a200e3b7725225ba3780a47db913434afdf.gifv" class="fr-fic fr-dii" width="80" height="45.25"></a></div></div><!-- PAGEDOLL 
+		this works best with portrait style images or for mostly vertical-ish images! --><p style="width:190px; position:absolute; z-index:1000; margin-top:-245px; margin-left:122px;"><img src="https://f2.toyhou.se/file/f2-toyhou-se/images/99670115_YXY9QNxoTGiwydx.gif" class="fa-bounce fr-fic fr-dii" style="animation-duration: 1.5s;" width="180" height="171.328125"></p><!-- SPINNING STAR 1 
+		you can change the icon by switching fa-sparkle to any other fontawesome icons, or change the type by changing fas to a different type like far or fal! If you wanna change the animation type switch fa-spin to one of the other fontawesome animations! -->
+<i class="fas fa-sparkle fa-spin" style="text-shadow: 2px 2px 5px #b4d5ff; color:#e9fcff; position:absolute;top:136px;left:-28px;z-index: 1002; font-size:40px; filter: drop-shadow(#b4d5ff 0px 0px 2px);"></i>
+<!-- SPINNING STAR 2 -->
+<i class="fas fa-sparkle fa-spin fa-spin-reverse" style="text-shadow: 2px 2px 5px #ffeab4; color:#fffde9; position:absolute;top:114px;left:-12px;z-index: 1002; font-size:25px; filter: drop-shadow(#ffeab4 0px 0px 2px);"></i>
+<!-- SPINNING STAR 3 -->
+<i class="fas fa-sparkle fa-spin" style="text-shadow: 2px 2px 5px #ffb4d6; color:#ffe9f5; position:absolute;top:-15px;left:270px;z-index: 1002; font-size:40px; filter: drop-shadow(#ffb4d6 0px 0px 2px);"></i>
+<!-- SPINNING STAR 4 -->
+<i class="fas fa-sparkle fa-spin fa-spin-reverse" style="text-shadow: 2px 2px 5px #ffeab4; color:#fffde9; position:absolute;top:23px;left:288px;z-index: 1002; font-size:25px; filter: drop-shadow(#ffeab4 0px 0px 2px);"></i>
+<!-- MUSIC PLAYER 
+		go find the song you want on YouTube, click "embed", and copy the string of letters/numbers after the /embed/ and paste it where it says EMBED --><div class="card rounded-circle" style="height:70px;width:70px;background-color:#F8F8F0;border-radius:3em; border: 4px #A17262 dashed; position:absolute; z-index:1000; margin-top:-45px; margin-left:-30px;"><span class="fr-video fr-fvc fr-dvb fr-draggable" contenteditable="false"><iframe src="https://www.youtube.com/watch?v=2yJgwwDcgV8" frameborder="0" style="height:3rem;width:3rem;opacity:.001;position:absolute;top:7px;left:8px;z-index:1002;"></iframe></span><i class="fas fa-compact-disc fa-spin mx-auto my-auto fa-3x" style="color:#C5AE9E;"></i></div><!-- MUSIC INFO --><div class="d-flex justify-content-between px-2" style="border-radius: 7px; margin-left:33px; margin-top:6px;"><p class="font-weight-bold my-auto" style="color: #F8F8F0; font-size: 0.7rem;">nyan cat - utau</p></div><!-- CREDITS --><p style="text-align: right; font-size: 0.7rem; margin-top: -16px; margin-right:-2px;"><!-- BG CREDIT! The stamps already have clickable credit links but if you want to add more boxes, copy from <a to </a> and paste! -->
+<a href="URL"></a>
+<!-- PAGEDOLL CREDIT! -->
+<a href="URL"></a>
+<!-- CODE CREDIT, DON'T REMOVE -->
+<a href="https://toyhou.se/omgeeve3"></a></p></div><!-- CARD END --></div><!-- WHOLE CODE END -->
